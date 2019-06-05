@@ -34,7 +34,7 @@ Non-callable Classes are given a (Not callable) suffix.
 * [SimulateSource](https://github.com/SharperJBCA/COMAPreduce/blob/942d9769511450d78d99a584f5588f004835e626/comancpipeline/Analysis/Simulations.py#L24) - Simulate a point source in the TOD.
 * [SimulateNoise](https://github.com/SharperJBCA/COMAPreduce/blob/942d9769511450d78d99a584f5588f004835e626/comancpipeline/Analysis/Simulations.py#L56) - Simulate 1/f and white noise in the TOD.
 
-## Massaging 
+### Massaging 
 
 * [CheckDsetSizes](https://github.com/SharperJBCA/COMAPreduce/blob/942d9769511450d78d99a584f5588f004835e626/comancpipeline/Analysis/Massaging.py#L13) - Check if the dimensions of any given array in the data have changed (e.g. after invoking DownSampleFrequency) and update internally.
 * [CopyDsets](https://github.com/SharperJBCA/COMAPreduce/blob/942d9769511450d78d99a584f5588f004835e626/comancpipeline/Analysis/Massaging.py#L35) - Copy all remaining, unprocessed Level 1 groups/datasets/attributes to the new reduced dataset.
